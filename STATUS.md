@@ -1,6 +1,7 @@
 # IKHOE — Public Progress Status
 
-**Fecha de corte:** 2026-09-07  
+**Última fecha de corte documentada:** 2026-09-07  
+**Aviso de vigencia (2026-12-30):** este estado está desactualizado y NO certifica el estado actual de producción, HomeCity, Railway, ni la continuidad operativa. Las afirmaciones de despliegue y pruebas que siguen son históricas hasta que se repitan y documenten con evidencia reciente.  
 **Estado:** PROGRESSING  
 **Nivel público:** 3/5 — Producto público activo; plataforma ampliándose bajo gates de evidencia  
 **Índice público de progreso:** 58/100
