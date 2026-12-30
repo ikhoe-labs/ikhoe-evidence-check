@@ -20,7 +20,7 @@ A capability is not promoted to operational status merely because code exists. E
 
 IKHOE Evidence Check helps teams inspect CSV datasets before analysis, reporting, automation, or AI/data workflows. It can surface observable signals such as schema structure, missing values, exact duplicate rows, an input SHA-256 fingerprint, and a deterministic audit run identifier.
 
-**Current offer:** COP 39,900/month.
+**Last documented offer:** COP 39,900/month. **Pricing freshness:** not revalidated as of 2026-12-30; confirm the external checkout before quoting or purchasing.
 
 **Product landing:** `public/index.html`.
 
