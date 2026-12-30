@@ -2,9 +2,9 @@
 
 **Deterministic data-quality auditing with evidence you can inspect and verify.**
 
-> **PROGRESSING · Level 3/5 · 58/100** — public product active; broader IKHOE platform remains evidence-gated.
+> **Historical snapshot · Level 3/5 · 58/100 (2026-09-07)** — not a current operational certification.
 >
-> See [`STATUS.md`](STATUS.md) for the current public progress and evidence boundary.
+> **Status freshness:** the latest documented snapshot is 2026-09-07. It is not current operational evidence. See [`STATUS.md`](STATUS.md) for the historical snapshot and evidence boundary.
 
 ## What IKHOE is building
 
